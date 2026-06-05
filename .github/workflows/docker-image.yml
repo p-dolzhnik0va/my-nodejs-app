@@ -23,6 +23,10 @@ jobs:
       run: docker build . --file Dockerfile --tag my-image-name:$(date +%s)
     - name: Upload a Build Artifact
       uses: actions/upload-artifact@v7.0.1
+      with:
+         name: my-build-files       # Имя создаваемого артефакта (по умолчанию 'artifact')
+         path: dist/                # Путь к файлу или папке, которую нужно сохранить
+
 
     
       
